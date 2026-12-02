@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" spacing="10.0" style="-fx-background-color: #f1f5f9;" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="views.TransactionController">
+   <padding>
+      <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+   </padding>
+   <children>
+      <Label style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #123b68;" text="TRANSACTIONS" />
+      <ComboBox fx:id="accountBox" maxWidth="300.0" onAction="#handleAccountChanged" promptText="Select account" />
+      <Label fx:id="balanceLabel" style="-fx-font-weight: bold;" text="Balance: -" />
+      <TextField fx:id="amountField" maxWidth="300.0" promptText="Amount (BWP)" />
+      <HBox alignment="CENTER" spacing="10.0">
+         <children>
+            <Button mnemonicParsing="false" onAction="#handleDeposit" style="-fx-background-color: #123b68; -fx-text-fill: white;" text="DEPOSIT" />
+            <Button mnemonicParsing="false" onAction="#handleWithdraw" text="WITHDRAW" />
+            <Button mnemonicParsing="false" onAction="#handleInterest" text="PAY INTEREST" />
+         </children>
+      </HBox>
+      <Label fx:id="message" />
+      <Label style="-fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #123b68;" text="Transaction history" />
+      <ListView fx:id="historyList" maxWidth="450.0" prefHeight="200.0" />
+      <Button mnemonicParsing="false" onAction="#handleBack" text="BACK TO ACCOUNTS" />
+   </children>
+</VBox>

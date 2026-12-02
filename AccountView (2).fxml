@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" spacing="10.0" style="-fx-background-color: #f1f5f9;" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="views.AccountController">
+   <padding>
+      <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+   </padding>
+   <children>
+      <Label style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #123b68;" text="MY ACCOUNTS" />
+      <Label fx:id="welcomeLabel" />
+      <Label text="Choose an account:" />
+      <ListView fx:id="accountList" maxWidth="450.0" prefHeight="120.0" />
+      <Button mnemonicParsing="false" onAction="#handleView" style="-fx-background-color: #123b68; -fx-text-fill: white;" text="VIEW TRANSACTIONS" />
+      <Label style="-fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #123b68;" text="Open a new account" />
+      <ComboBox fx:id="accountTypeBox" maxWidth="300.0" promptText="Select account type" />
+      <TextField fx:id="branchField" maxWidth="300.0" promptText="Branch" />
+      <TextField fx:id="initialDepositField" maxWidth="300.0" promptText="Initial deposit (BWP)" />
+      <Label text="Cheque account only:" />
+      <TextField fx:id="companyField" maxWidth="300.0" promptText="Company name" />
+      <TextField fx:id="companyAddressField" maxWidth="300.0" promptText="Company address" />
+      <Button mnemonicParsing="false" onAction="#handleOpenAccount" style="-fx-background-color: #123b68; -fx-text-fill: white;" text="OPEN ACCOUNT" />
+      <Label fx:id="message" />
+      <Button mnemonicParsing="false" onAction="#handleLogout" text="LOG OUT" />
+   </children>
+</VBox>
