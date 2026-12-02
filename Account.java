@@ -122,4 +122,4 @@ public abstract class Account {
         this.transactions.clear();
         this.transactions.addAll(history);
     }
-}
+} 
